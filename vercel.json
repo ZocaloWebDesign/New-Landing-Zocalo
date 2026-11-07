@@ -66,5 +66,29 @@
       "source": "/politica-de-cookies",
       "destination": "/politica-de-cookies.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zocalo.digital"
+        }
+      ],
+      "destination": "https://zocalo.digital/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "zocalodigital.vercel.app"
+        }
+      ],
+      "destination": "https://zocalo.digital/$1",
+      "permanent": true
+    }
   ]
 }
