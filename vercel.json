@@ -55,6 +55,10 @@
   ],
   "rewrites": [
     {
+      "source": "/preguntas-frecuentes",
+      "destination": "/preguntas-frecuentes.html"
+    },
+    {
       "source": "/politica-de-privacidad",
       "destination": "/politica-de-privacidad.html"
     },
