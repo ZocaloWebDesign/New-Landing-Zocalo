@@ -45,7 +45,7 @@ body { color: var(--texto); font-family: var(--sans); -webkit-font-smoothing: an
 .fig { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* Siluetas con filtros pesados: capa propia y quieta (se rasteriza una sola vez).
    El destello va en otra capa para no repintar los filtros en cada cuadro. */
-.fig--base { will-change: transform; transform: translateZ(0); }
+.fig--base { display: block; object-fit: fill; will-change: transform; transform: translateZ(0); }
 .fig--trail { pointer-events: none; }
 
 /* Border trail: un destello recorre el contorno de cada silueta */

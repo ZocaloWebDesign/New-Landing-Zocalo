@@ -233,12 +233,16 @@
     wake();
   });
 
-  layout(); draw(performance.now()); wake();
-  new ResizeObserver(() => { layout(); draw(performance.now()); wake(); }).observe(scene);
-  new IntersectionObserver((entries) => {
-    visible = entries[0] ? entries[0].isIntersecting : true;
-    if (visible) { lastTick = performance.now(); wake(); }
-  }).observe(root);
+  // El pie se calcula y se dibuja recién cuando está cerca (no al cargar la página).
+  const iniciar = () => {
+    layout(); draw(performance.now()); wake();
+    new ResizeObserver(() => { layout(); draw(performance.now()); wake(); }).observe(scene);
+    new IntersectionObserver((entries) => {
+      visible = entries[0] ? entries[0].isIntersecting : true;
+      if (visible) { lastTick = performance.now(); wake(); }
+    }).observe(root);
+  };
+  new IntersectionObserver((es, io) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); iniciar(); } }, { rootMargin: '1500px 0px' }).observe(root);
 
   // La entrada empieza una sola vez, cuando se ve un quinto del footer.
   const rio = new IntersectionObserver((entries) => {

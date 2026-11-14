@@ -1,0 +1,547 @@
+{
+  "esquema": "zocalo-resultado-1",
+  "area": "seo",
+  "criterio": "seo-4",
+  "local": false,
+  "etiqueta": "publicado-dominio",
+  "url": "https://zocalo.digital/",
+  "fecha": "2026-11-07",
+  "opciones": {
+    "local": false,
+    "keyword": null
+  },
+  "nota": 99,
+  "nota_sin_tope": 99,
+  "veredicto": "BUENO",
+  "bloqueantes": [],
+  "lighthouse_seo": 100,
+  "grupos": [
+    {
+      "g": "A",
+      "nombre": "Indexación y rastreo",
+      "pts": 31,
+      "max": 32,
+      "pct": 97
+    },
+    {
+      "g": "B",
+      "nombre": "Metadatos",
+      "pts": 21,
+      "max": 21,
+      "pct": 100
+    },
+    {
+      "g": "C",
+      "nombre": "Contenido y estructura",
+      "pts": 20,
+      "max": 20,
+      "pct": 100
+    },
+    {
+      "g": "D",
+      "nombre": "Datos estructurados",
+      "pts": 10,
+      "max": 10,
+      "pct": 100
+    },
+    {
+      "g": "E",
+      "nombre": "Vista previa al compartir",
+      "pts": 8,
+      "max": 8,
+      "pct": 100
+    },
+    {
+      "g": "F",
+      "nombre": "Enlaces",
+      "pts": 9,
+      "max": 9,
+      "pct": 100
+    },
+    {
+      "g": "G",
+      "nombre": "Móvil y experiencia",
+      "pts": 8,
+      "max": 8,
+      "pct": 100
+    }
+  ],
+  "datos": {
+    "title": "Zócalo Digital | Agencia web: sitios y tiendas online",
+    "desc": "Zócalo Digital es una agencia web: diseñamos y desarrollamos sitios y tiendas online a medida para que tu negocio aparezca en Google.",
+    "h1": "¿QUIÉNES SOMOS?",
+    "palabras": 684,
+    "headings": 20,
+    "imagenes": 30,
+    "ld_tipos": [
+      "ProfessionalService",
+      "WebSite",
+      "WebPage"
+    ],
+    "og": 4
+  },
+  "checks": [
+    {
+      "g": "A",
+      "id": "status",
+      "nombre": "La página responde 200",
+      "max": 3,
+      "estado": "ok",
+      "ev": "HTTP 200",
+      "fix": "La URL debe responder 200 sin errores.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "A",
+      "id": "https",
+      "nombre": "Usa HTTPS",
+      "max": 2,
+      "estado": "ok",
+      "ev": "https://zocalo.digital/",
+      "fix": "Servir el sitio por HTTPS.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "A",
+      "id": "http2https",
+      "nombre": "http:// redirige a https:// con 301",
+      "max": 3,
+      "estado": "ok",
+      "ev": "http → 308 https://zocalo.digital/",
+      "fix": "Redirección permanente (301) de http a https.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "A",
+      "id": "www",
+      "nombre": "Una sola versión (con o sin www)",
+      "max": 2,
+      "estado": "ok",
+      "ev": "https://www.zocalo.digital → 308 https://zocalo.digital/",
+      "fix": "Redirigir con 301 la otra variante a la elegida.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "A",
+      "id": "noindex",
+      "nombre": "No bloquea la indexación (noindex)",
+      "max": 5,
+      "estado": "ok",
+      "ev": "Sin noindex en meta ni cabecera",
+      "fix": "Quitar noindex (suele quedar heredado de staging).",
+      "bloqueante": false,
+      "pts": 5
+    },
+    {
+      "g": "A",
+      "id": "robots",
+      "nombre": "robots.txt existe y no bloquea todo",
+      "max": 4,
+      "estado": "ok",
+      "ev": "robots.txt correcto",
+      "fix": "Crear robots.txt que permita rastrear.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "A",
+      "id": "robots-sitemap",
+      "nombre": "robots.txt indica el sitemap",
+      "max": 1,
+      "estado": "ok",
+      "ev": "https://zocalo.digital/sitemap.xml",
+      "fix": "Agregar `Sitemap: https://dominio/sitemap.xml`.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "A",
+      "id": "recursos",
+      "nombre": "robots.txt no bloquea CSS ni JS del sitio",
+      "max": 2,
+      "estado": "ok",
+      "ev": "5 recursos revisados, ninguno bloqueado",
+      "fix": "Quitar de robots.txt los Disallow que bloquean estilos o scripts: Google debe ver la página como un usuario.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "A",
+      "id": "sitemap",
+      "nombre": "sitemap.xml válido con las URLs del sitio",
+      "max": 3,
+      "estado": "ok",
+      "ev": "4 URL(s)",
+      "fix": "Crear sitemap.xml con las URLs canónicas absolutas.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "A",
+      "id": "sitemap-urls",
+      "nombre": "Las URLs del sitemap responden 200",
+      "max": 1,
+      "estado": "falla",
+      "ev": "https://zocalo.digital/politica-de-cookies → fetch failed",
+      "fix": "Quitar del sitemap lo que no responde 200.",
+      "bloqueante": false,
+      "pts": 0
+    },
+    {
+      "g": "A",
+      "id": "canonical",
+      "nombre": "Canonical autorreferente y absoluta",
+      "max": 4,
+      "estado": "ok",
+      "ev": "canonical = https://zocalo.digital/",
+      "fix": "Una sola canonical, absoluta, apuntando a la URL pública final.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "A",
+      "id": "404",
+      "nombre": "Una URL inexistente devuelve 404 real",
+      "max": 1,
+      "estado": "ok",
+      "ev": "HTTP 404",
+      "fix": "Configurar una página 404 que responda con código 404.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "A",
+      "id": "dominio",
+      "nombre": "Usa dominio propio (no de prueba)",
+      "max": 1,
+      "estado": "ok",
+      "ev": "zocalo.digital",
+      "fix": "Antes de entregar al cliente, publicar en su dominio.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "B",
+      "id": "title",
+      "nombre": "Tiene <title>",
+      "max": 4,
+      "estado": "ok",
+      "ev": "\"Zócalo Digital | Agencia web: sitios y tiendas online\"",
+      "fix": "Título único y descriptivo con servicio y marca.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "B",
+      "id": "title-len",
+      "nombre": "Largo del title (25 a 65 caracteres)",
+      "max": 3,
+      "estado": "ok",
+      "ev": "53 caracteres",
+      "fix": "Ajustar a 25 a 65 caracteres para que no se corte.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "B",
+      "id": "title-marca",
+      "nombre": "El title incluye el nombre del negocio",
+      "max": 1,
+      "estado": "ok",
+      "ev": "\"Zócalo Digital | Agencia web: sitios y tiendas online\"",
+      "fix": "Sumar el nombre del negocio al title (y la zona si es un negocio local): ayuda a quien ya lo conoce a reconocerlo en el resultado.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "B",
+      "id": "desc",
+      "nombre": "Tiene meta description",
+      "max": 4,
+      "estado": "ok",
+      "ev": "\"Zócalo Digital es una agencia web: diseñamos y desarrollamos sitios y tiendas online a medida para que tu negocio aparez\"",
+      "fix": "Escribir una descripción real de la página.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "B",
+      "id": "desc-len",
+      "nombre": "Largo de la description (70 a 165)",
+      "max": 3,
+      "estado": "ok",
+      "ev": "133 caracteres",
+      "fix": "Ajustar a 70 a 165 caracteres.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "B",
+      "id": "h1",
+      "nombre": "Exactamente un <h1>",
+      "max": 3,
+      "estado": "ok",
+      "ev": "1 h1: \"¿QUIÉNES SOMOS?\"",
+      "fix": "Un solo h1 que diga de qué trata la página.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "B",
+      "id": "lang",
+      "nombre": "Idioma declarado (lang)",
+      "max": 2,
+      "estado": "ok",
+      "ev": "lang=\"es\"",
+      "fix": "Agregar <html lang=\"es-AR\">.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "B",
+      "id": "favicon",
+      "nombre": "Favicon",
+      "max": 1,
+      "estado": "ok",
+      "ev": "Declarado",
+      "fix": "Agregar favicon.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "C",
+      "id": "html-inicial",
+      "nombre": "El texto está en el HTML inicial (no solo por JavaScript)",
+      "max": 5,
+      "estado": "ok",
+      "ev": "HTML inicial: 694 palabras · renderizado: 684",
+      "fix": "Servir el contenido en el HTML (prerender/SSR); Google ejecuta JS pero con demora.",
+      "bloqueante": false,
+      "pts": 5
+    },
+    {
+      "g": "C",
+      "id": "palabras",
+      "nombre": "Hay texto suficiente (200+ palabras)",
+      "max": 3,
+      "estado": "ok",
+      "ev": "684 palabras",
+      "fix": "Explicar servicios, zona y diferenciales con texto real.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "C",
+      "id": "headings",
+      "nombre": "Jerarquía de títulos sin saltos",
+      "max": 2,
+      "estado": "ok",
+      "ev": "h1 h2 h2 h2 h3 h3 h3 h3",
+      "fix": "Ordenar h1 → h2 → h3 sin saltarse niveles.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "C",
+      "id": "alt",
+      "nombre": "Imágenes con alt",
+      "max": 4,
+      "estado": "ok",
+      "ev": "30 imágenes; 0 sin alt; 0 con alt tipo nombre de archivo",
+      "fix": "Alt descriptivo (o alt=\"\" si es decorativa).",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "C",
+      "id": "anchors",
+      "nombre": "Enlaces con texto descriptivo",
+      "max": 3,
+      "estado": "ok",
+      "ev": "0 genéricos/vacíos de 42",
+      "fix": "Que el texto del enlace diga a dónde lleva.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "C",
+      "id": "canvas",
+      "nombre": "El texto importante no depende de un <canvas>",
+      "max": 1,
+      "estado": "ok",
+      "ev": "3 canvas; texto en HTML inicial: 694 palabras",
+      "fix": "Google no lee texto dibujado en un canvas: repetirlo como texto real en el HTML (h1/p, aunque sea solo para lectores de pantalla).",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "C",
+      "id": "enlaces-rastreables",
+      "nombre": "Los enlaces son <a href> reales (no solo JavaScript)",
+      "max": 2,
+      "estado": "ok",
+      "ev": "0 elementos que navegan con onclick/role=link sin <a href>",
+      "fix": "Usar <a href=\"/ruta\"> para navegar: Google solo sigue enlaces reales.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "D",
+      "id": "ld",
+      "nombre": "Tiene JSON-LD (en la página ya renderizada)",
+      "max": 4,
+      "estado": "ok",
+      "ev": "1 bloque(s); tipos: ProfessionalService, WebSite, WebPage",
+      "fix": "Agregar Organization/LocalBusiness + WebSite en JSON-LD.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "D",
+      "id": "ld-valido",
+      "nombre": "El JSON-LD no tiene errores de sintaxis",
+      "max": 2,
+      "estado": "ok",
+      "ev": "0 bloque(s) inválidos",
+      "fix": "Corregir el JSON.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "D",
+      "id": "ld-tipo",
+      "nombre": "Usa un tipo útil (Organization, LocalBusiness, WebSite…)",
+      "max": 2,
+      "estado": "ok",
+      "ev": "ProfessionalService, WebSite, WebPage",
+      "fix": "Usar el tipo más específico para el negocio.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "D",
+      "id": "ld-campos",
+      "nombre": "Incluye nombre y URL",
+      "max": 2,
+      "estado": "ok",
+      "ev": "name=Zócalo Digital url=https://zocalo.digital/",
+      "fix": "Completar name y url (y logo si es posible).",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "E",
+      "id": "og",
+      "nombre": "Open Graph (título, descripción, imagen, url)",
+      "max": 4,
+      "estado": "ok",
+      "ev": "Tiene: og:title, og:description, og:image, og:url",
+      "fix": "Completar og:title, og:description, og:image y og:url.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "E",
+      "id": "og-img",
+      "nombre": "La imagen para compartir existe y es absoluta",
+      "max": 2,
+      "estado": "ok",
+      "ev": "https://zocalo.digital/assets/og.jpg → 200 image/jpeg",
+      "fix": "Usar URL absoluta a una imagen que cargue (1200×630).",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "E",
+      "id": "twitter",
+      "nombre": "Tarjeta de X/Twitter",
+      "max": 1,
+      "estado": "ok",
+      "ev": "summary_large_image",
+      "fix": "Agregar twitter:card=summary_large_image.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "E",
+      "id": "og-extra",
+      "nombre": "og:locale y og:site_name",
+      "max": 1,
+      "estado": "ok",
+      "ev": "locale=es_AR site_name=Zócalo Digital",
+      "fix": "Agregarlos.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "F",
+      "id": "rotos",
+      "nombre": "Enlaces internos sin romper",
+      "max": 4,
+      "estado": "ok",
+      "ev": "3 enlaces revisados, todos bien",
+      "fix": "Corregir o quitar los enlaces rotos.",
+      "bloqueante": false,
+      "pts": 4
+    },
+    {
+      "g": "F",
+      "id": "url-limpias",
+      "nombre": "URL descriptivas (sin números o códigos al azar)",
+      "max": 1,
+      "estado": "ok",
+      "ev": "4 URL revisadas",
+      "fix": "Usar palabras en la URL (/viajes/camboriu) en vez de códigos o parámetros; ayuda al usuario y a las migas de pan.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "F",
+      "id": "huerfanas",
+      "nombre": "Las páginas del sitemap se alcanzan con un enlace desde la home",
+      "max": 1,
+      "estado": "ok",
+      "ev": "Todas enlazadas",
+      "fix": "Google descubre páginas sobre todo por enlaces: enlazar cada página importante desde otra página encontrable.",
+      "bloqueante": false,
+      "pts": 1
+    },
+    {
+      "g": "F",
+      "id": "anclas",
+      "nombre": "Los enlaces ancla (#) llevan a una sección que existe",
+      "max": 3,
+      "estado": "ok",
+      "ev": "23 anclas, todas con destino",
+      "fix": "Crear la sección con ese id o corregir el enlace.",
+      "bloqueante": false,
+      "pts": 3
+    },
+    {
+      "g": "G",
+      "id": "viewport",
+      "nombre": "Viewport para móviles",
+      "max": 2,
+      "estado": "ok",
+      "ev": "width=device-width, initial-scale=1",
+      "fix": "Agregar <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">.",
+      "bloqueante": false,
+      "pts": 2
+    },
+    {
+      "g": "G",
+      "id": "lighthouse",
+      "nombre": "Lighthouse SEO (comprobaciones automáticas de Google)",
+      "max": 6,
+      "estado": "ok",
+      "ev": "100/100",
+      "fix": "Resolver las comprobaciones que fallan.",
+      "bloqueante": false,
+      "pts": 6
+    }
+  ]
+}

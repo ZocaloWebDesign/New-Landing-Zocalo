@@ -273,6 +273,8 @@
 (() => {
   const canvas = document.getElementById('waves');
   if (!canvas) return;
+  // el shader se compila recién cuando el final de la página está cerca (no al cargar)
+  const arrancar = () => {
   const gl = canvas.getContext('webgl', { antialias: false });
   if (!gl) return;
   const VERT = `attribute vec2 a_position;
@@ -397,6 +399,8 @@ void main() {
   const kick = () => { if (!raf && inView) raf = requestAnimationFrame(draw); };
   new IntersectionObserver(([e]) => { inView = e.isIntersecting; kick(); }).observe(canvas);
   new ResizeObserver(kick).observe(canvas);
+  };
+  new IntersectionObserver((es, io) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); arrancar(); } }, { rootMargin: '1500px 0px' }).observe(canvas);
 })();
 
 // Anclas internas: los bloques con position:sticky (portada, "Por qué", "Soluciones") cambian de lugar según el scroll.
